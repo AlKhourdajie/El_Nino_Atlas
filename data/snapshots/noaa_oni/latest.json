@@ -3,14 +3,14 @@
   "files": [
     {
       "bytes": 23050,
-      "retrieved_at": "2026-11-30T13:50:52Z",
-      "sha256": "118c563331335c8649cdc2677e6be7ae89d1259d901345fcddbc2857af280f7f",
+      "retrieved_at": "2026-12-01T21:16:56Z",
+      "sha256": "e596cd2d7fe12d07c829499067737ad69a1b07a000b6eec600b331aa13a889d8",
       "url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt"
     },
     {
       "bytes": 14752,
-      "retrieved_at": "2026-11-30T13:50:53Z",
-      "sha256": "1297887f581b6190e459cbbf8bdec9a703ff65c1a229e2de4dd94285254f35c8",
+      "retrieved_at": "2026-12-01T21:16:56Z",
+      "sha256": "e7aa56a9c7e0cc9d00ea94ab7cf4f8c8649b48529c6e3687f7fe5d982b1ca71b",
       "url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt"
     }
   ],
@@ -18,8 +18,8 @@
   "landing_url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/oni/v6/",
   "last_date": "2026-09-01",
   "licence_id": "LicenseRef-US-PD",
-  "raw_sha256": "118c563331335c8649cdc2677e6be7ae89d1259d901345fcddbc2857af280f7f",
-  "retrieved_at": "2026-11-30T13:50:52Z",
+  "raw_sha256": "e596cd2d7fe12d07c829499067737ad69a1b07a000b6eec600b331aa13a889d8",
+  "retrieved_at": "2026-12-01T21:16:56Z",
   "row_count": 1842,
   "series_ids": [
     "ONI",
