@@ -2,19 +2,19 @@
   "attribution": "The World Bank: Commodity Price Data (The Pink Sheet): World Bank Prospects Group",
   "files": [
     {
-      "bytes": 587760,
-      "retrieved_at": "2026-12-01T21:16:57Z",
-      "sha256": "3c8d9d8dbb48342fdbf24777c39a8ce8964cc2fd0958f72f6779e6e4ad99cde2",
+      "bytes": 588632,
+      "retrieved_at": "2026-12-03T02:28:36Z",
+      "sha256": "d7a0549513bec7dc4e3d86973f9ff723082cfd045b2c4a3283b6a4088ecc4e14",
       "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"
     }
   ],
   "first_date": "1960-01-01",
   "landing_url": "https://www.worldbank.org/en/research/commodity-markets",
-  "last_date": "2026-10-01",
+  "last_date": "2026-11-01",
   "licence_id": "CC-BY-4.0",
-  "raw_sha256": "3c8d9d8dbb48342fdbf24777c39a8ce8964cc2fd0958f72f6779e6e4ad99cde2",
-  "retrieved_at": "2026-12-01T21:16:57Z",
-  "row_count": 4812,
+  "raw_sha256": "d7a0549513bec7dc4e3d86973f9ff723082cfd045b2c4a3283b6a4088ecc4e14",
+  "retrieved_at": "2026-12-03T02:28:36Z",
+  "row_count": 4818,
   "series_ids": [
     "COCOA",
     "COFFEE_ARABIC",
