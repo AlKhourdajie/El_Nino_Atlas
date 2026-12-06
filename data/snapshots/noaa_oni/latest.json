@@ -3,13 +3,13 @@
   "files": [
     {
       "bytes": 23075,
-      "retrieved_at": "2026-12-05T12:05:20Z",
+      "retrieved_at": "2026-12-06T12:01:36Z",
       "sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8",
       "url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt"
     },
     {
       "bytes": 14768,
-      "retrieved_at": "2026-12-05T12:05:20Z",
+      "retrieved_at": "2026-12-06T12:01:37Z",
       "sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c",
       "url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt"
     }
@@ -19,7 +19,7 @@
   "last_date": "2026-10-01",
   "licence_id": "LicenseRef-US-PD",
   "raw_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8",
-  "retrieved_at": "2026-12-05T12:05:20Z",
+  "retrieved_at": "2026-12-06T12:01:36Z",
   "row_count": 1844,
   "series_ids": [
     "ONI",
