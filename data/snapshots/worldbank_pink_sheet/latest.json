@@ -3,7 +3,7 @@
   "files": [
     {
       "bytes": 588632,
-      "retrieved_at": "2026-12-08T14:33:13Z",
+      "retrieved_at": "2026-12-09T16:53:22Z",
       "sha256": "d7a0549513bec7dc4e3d86973f9ff723082cfd045b2c4a3283b6a4088ecc4e14",
       "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"
     }
@@ -13,7 +13,7 @@
   "last_date": "2026-11-01",
   "licence_id": "CC-BY-4.0",
   "raw_sha256": "d7a0549513bec7dc4e3d86973f9ff723082cfd045b2c4a3283b6a4088ecc4e14",
-  "retrieved_at": "2026-12-08T14:33:13Z",
+  "retrieved_at": "2026-12-09T16:53:22Z",
   "row_count": 4818,
   "series_ids": [
     "COCOA",
